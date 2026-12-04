@@ -1,0 +1,12 @@
+using UnityEngine;
+
+public class PillarMoveScript : MonoBehaviour
+{
+
+    public float pillarSpeed = 2.0f;
+
+    void Update()
+    {
+        transform.position += Vector3.left * (pillarSpeed * Time.deltaTime);
+    }
+}
