@@ -564,7 +564,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a761cfe43e5d40a4a8e79133d1c012d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PillarSpawnScript
-  spawnTime: 2
+  spawnTime: 1.5
+  Pillars: {fileID: 1215233260846121500, guid: ec704e88ab9d6da488a6671cf71fbb30, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
