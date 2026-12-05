@@ -1,6 +1,7 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-public class GameOverScript : MonoBehaviour
+public class GameOverAndRetryScript : MonoBehaviour
 {
     public GameObject gameOverUI;
 
@@ -12,6 +13,11 @@ public class GameOverScript : MonoBehaviour
     public void EndGame()
     {
         gameOverUI.SetActive(true);
+
     }
 
+    public void RestartGame()
+    {
+        SceneManager.LoadScene("Game");
+    }
 }

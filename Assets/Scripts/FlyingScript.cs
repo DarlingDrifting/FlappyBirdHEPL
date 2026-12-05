@@ -4,7 +4,7 @@ public class FlyingScript : MonoBehaviour
 {
     public float maxVerticalSpeed = 2.0f;
     private Rigidbody2D rbPlayer;
-    public GameOverScript gameOverScript;
+    public GameOverAndRetryScript gameOverScript;
 
     void Start()
     {
